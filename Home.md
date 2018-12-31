@@ -1,0 +1,1 @@
+This is an  image rating application built by spring boot which consists of mainly two services : image-service and an image-rating-service. The image-service is responsible for uploading, storing and retrieving  images while the user ratings on images managed by the image rating service.
